@@ -57,6 +57,6 @@ jobs:
           echo "Starting deployment..."
           echo "Pushing container to registry..."
           echo "Updating container orchestration..."
-          echo "Deployment complete! API is live.
+          echo "Deployment complete! API is live."
   
       
